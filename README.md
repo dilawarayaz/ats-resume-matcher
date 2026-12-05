@@ -4,7 +4,7 @@ Paste a job description and your resume to get an instant ATS-style match report
 
 ## Live demo
 
-https://ats-resume-matcher.vercel.app/
+https://ats-resume-matcher-dilawars-projects-825d5766.vercel.app/
 
 ## What it does
 
